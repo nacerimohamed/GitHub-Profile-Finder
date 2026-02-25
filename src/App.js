@@ -1,25 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
+import SearchBar from "./components/SearchBar";
+import ProfileCard from "./components/ProfileCard";
+import RepoList from "./components/RepoList";
+import ErrorMessage from "./components/ErrorMessage";
+import useGithub from "./hooks/useGithub";
 
-function App() {
+export default function App() {
+  const { user, repos, loading, error, searchUser } = useGithub();
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h1>GitHub Profile Finder</h1>
+
+      <SearchBar onSearch={searchUser} />
+
+      {loading && <p>Loading...</p>}
+      {error && <ErrorMessage message={error} />}
+      {user && <ProfileCard user={user} />}
+      {repos.length > 0 && <RepoList repos={repos} />}
     </div>
   );
 }
-
-export default App;
