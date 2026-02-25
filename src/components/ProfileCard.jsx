@@ -1,12 +1,18 @@
+import styles from "./ProfileCard.module.css";
+
+
 export default function ProfileCard({ user }) {
   return (
-    <div>
-      <img src={user.avatar_url} width="120" />
-      <h2>{user.name}</h2>
-      <p>{user.bio}</p>
-      <p>📍 {user.location}</p>
-      <p>📦 Repos: {user.public_repos}</p>
-      <p>👥 Followers: {user.followers}</p>
-    </div>
+    <div className={styles.card}>
+  <img src={user.avatar_url} className={styles.avatar} />
+  <h2>{user.name}</h2>
+  <p className={styles.bio}>{user.bio}</p>
+
+  <div className={styles.stats}>
+    <span>📦 {user.public_repos}</span>
+    <span>👥 {user.followers}</span>
+    <span>➡ {user.following}</span>
+  </div>
+</div>
   );
 }
