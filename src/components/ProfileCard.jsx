@@ -4,7 +4,11 @@ import styles from "./ProfileCard.module.css";
 export default function ProfileCard({ user }) {
   return (
     <div className={styles.card}>
-  <img src={user.avatar_url} className={styles.avatar} />
+  <img
+  src={user.avatar_url}
+  alt={`${user.login} avatar`}
+  className={styles.avatar}
+/>
   <h2>{user.name}</h2>
   <p className={styles.bio}>{user.bio}</p>
 
