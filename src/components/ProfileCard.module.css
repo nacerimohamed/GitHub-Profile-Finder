@@ -1,27 +1,50 @@
 .card {
-  background: var(--card);
+  background: var(--bg-secondary);
   border: 1px solid var(--border);
-  padding: 20px;
-  border-radius: 8px;
-  margin: 20px auto;
-  max-width: 500px;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
   text-align: center;
+  box-shadow: var(--card-shadow);
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.3);
 }
 
 .avatar {
   width: 120px;
+  height: 120px;
   border-radius: 50%;
-  margin-bottom: 15px;
-  border: 2px solid var(--green);
+  border: 3px solid var(--accent);
+  margin-bottom: 1rem;
+  object-fit: cover;
 }
 
 .bio {
-  color: var(--muted);
-  margin: 10px 0;
+  color: var(--text-secondary);
+  margin: 1rem 0;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .stats {
   display: flex;
-  justify-content: space-around;
-  margin-top: 15px;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.stats span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--bg-primary);
+  padding: 0.5rem 1rem;
+  border-radius: 30px;
+  border: 1px solid var(--border);
 }

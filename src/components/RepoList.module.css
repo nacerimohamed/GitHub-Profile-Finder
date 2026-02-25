@@ -1,33 +1,43 @@
 .repoGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 15px;
-  margin-top: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
 }
 
 .repoCard {
-  background: var(--card);
+  background: var(--bg-secondary);
   border: 1px solid var(--border);
-  padding: 15px;
-  border-radius: 6px;
-  transition: 0.2s;
+  border-radius: 10px;
+  padding: 1.5rem;
+  transition: var(--transition);
 }
 
 .repoCard:hover {
-  border-color: var(--green);
+  border-color: var(--accent);
+  transform: scale(1.02);
+  box-shadow: var(--card-shadow);
 }
 
 .repoName {
-  color: var(--green);
-  margin-bottom: 8px;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+  border-bottom: 1px dashed var(--border);
+  padding-bottom: 0.5rem;
 }
 
 .repoDesc {
-  color: var(--muted);
-  font-size: 14px;
-  margin-bottom: 10px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+  min-height: 2.8rem;
 }
 
 .repoStats {
-  font-size: 13px;
+  display: flex;
+  gap: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
 }

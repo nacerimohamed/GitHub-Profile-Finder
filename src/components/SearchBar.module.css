@@ -1,31 +1,42 @@
 .form {
   display: flex;
-  justify-content: center;
-  margin-bottom: 30px;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
 }
 
 .input {
-  width: 300px;
-  padding: 10px;
-  background: var(--card);
+  flex: 1 1 300px;
+  padding: 0.75rem 1rem;
+  background: var(--bg-secondary);
   border: 1px solid var(--border);
-  color: var(--text);
-  outline: none;
+  border-radius: 6px;
+  color: var(--text-primary);
+  font-size: 1rem;
+  transition: var(--transition);
 }
 
 .input:focus {
-  border-color: var(--green);
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.3);
 }
 
 .button {
-  padding: 10px 15px;
-  background: var(--green);
+  padding: 0.75rem 1.5rem;
+  background: var(--accent);
   border: none;
+  border-radius: 6px;
   color: white;
+  font-weight: 600;
+  font-size: 1rem;
   cursor: pointer;
-  transition: 0.2s;
+  transition: var(--transition);
+  border: 1px solid rgba(255,255,255,0.1);
 }
 
 .button:hover {
-  opacity: 0.8;
+  background: #1f6feb;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(88, 166, 255, 0.4);
 }
