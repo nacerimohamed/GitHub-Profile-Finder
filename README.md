@@ -5,6 +5,8 @@ A sleek, terminal-inspired GitHub profile search application built with **React 
 Search any GitHub username to instantly view their profile details, statistics, and public repositories — all in a modern dark terminal UI.
 
 ---
+**https://git-hub-profile-finder-ufaj.vercel.app/**
+---
 
 ## 🚀 Live Demo
 
